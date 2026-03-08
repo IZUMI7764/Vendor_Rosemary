@@ -194,7 +194,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/rosemary/proprietary/vendor/etc/init/android.hardware.keymaster@4.1-service.beanpod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@4.1-service.beanpod.rc \
     vendor/xiaomi/rosemary/proprietary/vendor/etc/init/android.hardware.media.c2@1.2-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2@1.2-mediatek.rc \
     vendor/xiaomi/rosemary/proprietary/vendor/etc/init/android.hardware.neuralnetworks@1.3-service-mtk-neuron.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks@1.3-service-mtk-neuron.rc \
-    vendor/xiaomi/rosemary/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
     vendor/xiaomi/rosemary/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
     vendor/xiaomi/rosemary/proprietary/vendor/etc/init/chipinfo_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/chipinfo_init.rc \
     vendor/xiaomi/rosemary/proprietary/vendor/etc/init/fuelgauged_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fuelgauged_init.rc \
@@ -562,11 +561,30 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/rosemary/proprietary/vendor/xbin/dc_cal:$(TARGET_COPY_OUT_VENDOR)/xbin/dc_cal
 
 PRODUCT_PACKAGES += \
+    arm.graphics-V1-ndk_platform \
+    libGLES_mali \
+    libGLES_meow \
+    libMEOW_data \
+    libMEOW_gift \
+    libMEOW_qt \
+    libMEOW_trace \
+    android.hardware.graphics.allocator@4.0-impl-mediatek \
+    android.hardware.graphics.mapper@4.0-impl-mediatek \
     consumerir.mt6785 \
     vendor.mediatek.hardware.nvram@1.1-impl \
+    vendor.mediatek.hardware.pq@2.15-impl \
+    libDefaultFpsActor \
+    libFrameRecord \
     libJpgEncPipe \
+    libNoFpsActor \
+    libOpenCL \
+    libaal_cust \
+    libaal_key \
+    libaal_mtk \
+    libaalservice \
     libaedv \
     libapmonitor_vendor \
+    libappgamepq \
     libapu_mdw \
     libapusys \
     libapusys_edma \
@@ -581,14 +599,24 @@ PRODUCT_PACKAGES += \
     libdeccfg \
     libdynamiclog \
     libfile_op \
+    libgamehdr \
+    libged \
+    libgpu_aux \
+    libgpud \
+    libgralloc_extra \
+    libgralloc_metadata \
+    libgralloctypes_mtk \
     libhdrvideo \
+    libheichal \
     libhevce_sb.ca7.android \
+    libicd_decoder \
     libion_mtk \
     libion_ulit \
     libipsec_ims_shr \
     libjpeg-alpha-oal_vendor \
     libjpeg-alpha_vendor \
     libladder \
+    libmml \
     libmsbc_mtk \
     libmtcloader \
     libmtkcutils \
@@ -602,24 +630,55 @@ PRODUCT_PACKAGES += \
     libnir_neon_driver_ndk.mtk.vndk \
     libnvram \
     libnvram_sec \
+    libpq_cust_base \
+    libpqframework \
     libscltm \
     libtflite_mtk \
     libthha \
+    libudf \
     libvcodec_oal \
     libverno \
     libvpu \
     libvpu5 \
     libwapi \
     meta_wifi_data \
+    libdpframework \
     libmtk_drvb \
+    libnir_neon_driver \
+    libpq_prot \
     libswdap \
     vendor.dolby.hardware.dms@2.0 \
     vendor.mediatek.hardware.apmonitor@2.0 \
     vendor.mediatek.hardware.apuware.utils@2.0 \
     vendor.mediatek.hardware.bluetooth.audio@2.1 \
     vendor.mediatek.hardware.bluetooth.audio@2.2 \
+    vendor.mediatek.hardware.mmagent@1.0 \
+    vendor.mediatek.hardware.mmagent@1.1 \
+    vendor.mediatek.hardware.mms@1.0 \
+    vendor.mediatek.hardware.mms@1.1 \
+    vendor.mediatek.hardware.mms@1.2 \
+    vendor.mediatek.hardware.mms@1.3 \
+    vendor.mediatek.hardware.mms@1.4 \
+    vendor.mediatek.hardware.mms@1.5 \
+    vendor.mediatek.hardware.mms@1.6 \
     vendor.mediatek.hardware.nvram@1.0 \
     vendor.mediatek.hardware.nvram@1.1 \
+    vendor.mediatek.hardware.pq@2.0 \
+    vendor.mediatek.hardware.pq@2.1 \
+    vendor.mediatek.hardware.pq@2.10 \
+    vendor.mediatek.hardware.pq@2.11 \
+    vendor.mediatek.hardware.pq@2.12 \
+    vendor.mediatek.hardware.pq@2.13 \
+    vendor.mediatek.hardware.pq@2.14 \
+    vendor.mediatek.hardware.pq@2.15 \
+    vendor.mediatek.hardware.pq@2.2 \
+    vendor.mediatek.hardware.pq@2.3 \
+    vendor.mediatek.hardware.pq@2.4 \
+    vendor.mediatek.hardware.pq@2.5 \
+    vendor.mediatek.hardware.pq@2.6 \
+    vendor.mediatek.hardware.pq@2.7 \
+    vendor.mediatek.hardware.pq@2.8 \
+    vendor.mediatek.hardware.pq@2.9 \
     audio.primary.mt6785 \
     audio.r_submix.mt6785 \
     sound_trigger.primary.default \
@@ -677,13 +736,6 @@ PRODUCT_PACKAGES += \
     APUWareXrpServer \
     AVCSecureVdecCA \
     VP9SecureVdecCA \
-    arm.graphics-V1-ndk_platform \
-    libGLES_mali \
-    libGLES_meow \
-    libMEOW_data \
-    libMEOW_gift \
-    libMEOW_qt \
-    libMEOW_trace \
     gc02m1bsunny_mipi_mono_IdxMgr \
     gc02m1bsunny_mipi_mono_india_IdxMgr \
     gc02m1bsunny_mipi_mono_india_tuning \
@@ -699,8 +751,6 @@ PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.6-impl-mediatek \
     android.hardware.gnss-impl-mediatek \
     android.hardware.gnss@2.1-impl-mediatek \
-    android.hardware.graphics.allocator@4.0-impl-mediatek \
-    android.hardware.graphics.mapper@4.0-impl-mediatek \
     fingerprint.fpc.default \
     fingerprint.goodix.default \
     gatekeeper.beanpod \
@@ -717,7 +767,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.postproc@1.0-impl \
     vendor.mediatek.hardware.keymaster_attestation@1.1-impl \
     vendor.mediatek.hardware.mms@1.6-impl \
-    vendor.mediatek.hardware.pq@2.15-impl \
     vendor.mediatek.hardware.videotelephony@1.0-impl \
     imx355ofilm_mipi_raw_IdxMgr \
     imx355ofilm_mipi_raw_india_IdxMgr \
@@ -1199,11 +1248,7 @@ PRODUCT_PACKAGES += \
     libCamera_ov64b40semcomipirawindia_portrait_capture_full \
     libCamera_ov64b40semcomipirawindia_portrait_preview_full \
     libDR \
-    libDefaultFpsActor \
-    libFrameRecord \
     libMiVideoFilter \
-    libNoFpsActor \
-    libOpenCL \
     libQstAlgo \
     libSQLiteModule_VER_ALL \
     libSonyIMX230PdafLibrary \
@@ -1217,10 +1262,6 @@ PRODUCT_PACKAGES += \
     libTEECommon \
     lib_bsscore \
     lib_sr_models \
-    libaal_cust \
-    libaal_key \
-    libaal_mtk \
-    libaalservice \
     libadpcmdec_mtk \
     libakm \
     libalCFR \
@@ -1228,7 +1269,6 @@ PRODUCT_PACKAGES += \
     libalhLDC \
     libanc_dc_base \
     libanc_dc_plugin_xiaomi_v2 \
-    libappgamepq \
     libarcsoft_beautyshot \
     libarcsoft_portrait_lighting \
     libarcsoft_portrait_lighting_c \
@@ -1321,23 +1361,14 @@ PRODUCT_PACKAGES += \
     libfft_vendor \
     libforkexecwrap \
     libformatter \
-    libgamehdr \
-    libged \
     libgf_ca \
     libgf_hal \
     libgoodixhwfingerprint \
-    libgpu_aux \
-    libgpud \
-    libgralloc_extra \
-    libgralloc_metadata \
-    libgralloctypes_mtk \
     libgwsd-ril \
     libgz_gp_client \
     libgz_uree \
-    libheichal \
     libhwm \
     libhydra \
-    libicd_decoder \
     libifcutils_mtk \
     libimageio \
     libimageio_plat_drv \
@@ -1355,7 +1386,6 @@ PRODUCT_PACKAGES += \
     libmibokeh_mt6873 \
     libmipc \
     libmmagent \
-    libmml \
     libmnetlink_v104 \
     libmnl \
     libmp3dec_mtk \
@@ -1445,8 +1475,6 @@ PRODUCT_PACKAGES += \
     libnotifyaudiohal \
     libnxp_extamp_intf \
     liboemcrypto \
-    libpq_cust_base \
-    libpqframework \
     libpqparamparser \
     libratconfig \
     libremosaic_wrapper \
@@ -1469,7 +1497,6 @@ PRODUCT_PACKAGES += \
     libteei_daemon_vfs \
     libtlcWidevineModularDrm \
     libtrm \
-    libudf \
     liburee_meta_drmkeyinstall \
     libvcodecdrv_header_stub \
     libvia-ril \
@@ -1485,12 +1512,9 @@ PRODUCT_PACKAGES += \
     libwvhidl \
     libxmi_high_dynamic_range \
     libwvdrmengine \
-    libdpframework \
     libmcv_runtime.mtk \
     libneuron_runtime.5 \
     libneuron_runtime \
-    libnir_neon_driver \
-    libpq_prot \
     libmtkcam_streaminfo_plugin-p1stt \
     ov02b1bofilm_mipi_raw_IdxMgr \
     ov02b1bofilm_mipi_raw_india_IdxMgr \
@@ -1530,35 +1554,10 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.keymaster_attestation@1.0 \
     vendor.mediatek.hardware.keymaster_attestation@1.1 \
     vendor.mediatek.hardware.lbs@1.0 \
-    vendor.mediatek.hardware.mmagent@1.0 \
-    vendor.mediatek.hardware.mmagent@1.1 \
-    vendor.mediatek.hardware.mms@1.0 \
-    vendor.mediatek.hardware.mms@1.1 \
-    vendor.mediatek.hardware.mms@1.2 \
-    vendor.mediatek.hardware.mms@1.3 \
-    vendor.mediatek.hardware.mms@1.4 \
-    vendor.mediatek.hardware.mms@1.5 \
-    vendor.mediatek.hardware.mms@1.6 \
     vendor.mediatek.hardware.mtkradioex@2.0 \
     vendor.mediatek.hardware.mtkradioex@3.0 \
     vendor.mediatek.hardware.netdagent@1.0 \
     vendor.mediatek.hardware.power@2.0 \
-    vendor.mediatek.hardware.pq@2.0 \
-    vendor.mediatek.hardware.pq@2.1 \
-    vendor.mediatek.hardware.pq@2.10 \
-    vendor.mediatek.hardware.pq@2.11 \
-    vendor.mediatek.hardware.pq@2.12 \
-    vendor.mediatek.hardware.pq@2.13 \
-    vendor.mediatek.hardware.pq@2.14 \
-    vendor.mediatek.hardware.pq@2.15 \
-    vendor.mediatek.hardware.pq@2.2 \
-    vendor.mediatek.hardware.pq@2.3 \
-    vendor.mediatek.hardware.pq@2.4 \
-    vendor.mediatek.hardware.pq@2.5 \
-    vendor.mediatek.hardware.pq@2.6 \
-    vendor.mediatek.hardware.pq@2.7 \
-    vendor.mediatek.hardware.pq@2.8 \
-    vendor.mediatek.hardware.pq@2.9 \
     vendor.mediatek.hardware.videotelephony@1.0_vendor \
     vendor.microtrust.hardware.soter@1.0 \
     wechat.beanpod \
@@ -1616,7 +1615,6 @@ PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.1-service.beanpod \
     android.hardware.media.c2@1.2-mediatek-64b \
     android.hardware.neuralnetworks@1.3-service-mtk-neuron \
-    android.hardware.secure_element@1.2-service-mediatek \
     camerahalserver \
     mtkfusionrild \
     tetheroffloadservice \
@@ -1663,7 +1661,11 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_media_c2@1_2-mediatek \
+    vendor_lib_hw_vulkan_mt6785_so \
+    vendor_lib_libdpframework_so \
     vendor_lib_libmtk_drvb_so \
+    vendor_lib_libnir_neon_driver_so \
+    vendor_lib_libpq_prot_so \
     vendor_lib64_hw_vulkan_mt6785_so \
     vendor_lib64_hw_gatekeeper_default_so \
     vendor_lib64_libdpframework_so \
